@@ -1,0 +1,92 @@
+/* App.css - Mobile & Tablet Responsiveness */
+
+@media (max-width: 1024px) {
+  .hero-title {
+    font-size: 3.5rem;
+  }
+  .nav-bar {
+    padding: 0 24px;
+    height: 64px;
+  }
+}
+
+@media (max-width: 768px) {
+  .desktop-only {
+    display: none !important;
+  }
+  .mobile-only {
+    display: flex !important;
+    align-items: center;
+    justify-content: center;
+    width: 44px;
+    height: 44px;
+    border-radius: 50%;
+  }
+  .hero-title {
+    font-size: 2.8rem;
+    line-height: 1.2;
+  }
+  .hero-subtitle {
+    font-size: 1.1rem;
+    margin-bottom: 32px;
+  }
+  .stats-grid {
+    grid-template-columns: 1fr;
+    gap: 16px;
+  }
+  .btn-primary, .btn-secondary {
+    padding: 14px 32px;
+    font-size: 1rem;
+  }
+  .nav-logo span {
+    font-size: 1.25rem;
+  }
+}
+
+.mobile-sidebar {
+  position: fixed;
+  top: 0;
+  right: 0;
+  width: 100vw;
+  height: 100vh;
+  z-index: 2000;
+  display: flex;
+  flex-direction: column;
+  background: rgba(5, 5, 5, 0.95);
+  backdrop-filter: blur(20px);
+}
+
+.mobile-sidebar a {
+  font-size: 1.5rem;
+  font-weight: 700;
+  color: #fff;
+}
+
+.app-container.menu-open {
+  overflow: hidden;
+}
+
+/* Authentication Overlay */
+.auth-overlay {
+  background: rgba(0, 0, 0, 0.7);
+  backdrop-filter: blur(12px);
+  -webkit-backdrop-filter: blur(12px);
+}
+
+.auth-modal h2 {
+  font-size: 2rem;
+  letter-spacing: -0.02em;
+}
+
+/* Hover effects for User Dashboard */
+.hover-white:hover { color: #fff !important; }
+.hover-red:hover { color: #ff4d4d !important; }
+
+/* Navigation highlight on scroll */
+.scrolled-nav {
+  top: 10px;
+  height: 64px;
+  background: rgba(10, 10, 10, 0.9);
+  border-color: var(--primary-glow);
+  box-shadow: 0 10px 30px rgba(0,0,0,0.5);
+}
